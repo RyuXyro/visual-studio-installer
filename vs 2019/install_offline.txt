@@ -1,0 +1,7 @@
+(cmd)
+
+C#, VB.NET, dan Windows Forms (.NET Desktop):
+Visual_Studio_2019_Community.exe --layout "%USERPROFILE%\Downloads\_VisualStudio_Offline_Installer\2019" --add Microsoft.VisualStudio.Workload.ManagedDesktop --includeRecommended --lang en-US
+
+C++ Desktop (C++ Desktop Development):
+Visual_Studio_2019_Community.exe --layout "%USERPROFILE%\Downloads\_VisualStudio_Offline_Installer\2019" --add Microsoft.VisualStudio.Workload.NativeDesktop --includeRecommended --lang en-US
