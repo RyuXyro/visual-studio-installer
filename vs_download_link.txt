@@ -1,0 +1,5 @@
+Visual Studio 2015 Community Update 3 (ISO Image): https://go.microsoft.com/fwlink/?LinkId=615448
+Visual Studio 2015 Community Update 3 (Web Installer): https://go.microsoft.com/fwlink/?LinkId=691126
+Visual Studio 2017: https://aka.ms/vs/15/release/vs_community.exe
+Visual Studio 2019: https://aka.ms/vs/16/release/vs_community.exe
+Visual Studio 2022: https://aka.ms/vs/17/release/vs_community.exe
